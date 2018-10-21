@@ -1,6 +1,6 @@
 #### Hardware
   * Oculus mobile device
-    * currently Samsung GearVR only
+    * including Samsung GearVR and Oculus Go
 
 <br>
 
