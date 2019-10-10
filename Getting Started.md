@@ -6,7 +6,7 @@ There are two ways to get started using onAirVR Client : building the official o
 
 ## Build the official onAirVR app
 1. Place your Oculus signature files into *Assets/Plugins/Android/assets/*.
-2. Switch *Platform* to "Android" and *Texture Compression* to "ETC2" in Build Settings.
+2. Switch *Platform* to "Android" and *Texture Compression* to "ASTC" in Build Settings.
 3. Build the project to APK file.
 
 ![Figure 1.](/onairvr/onairvr-client-for-oculus-mobile/wiki/images/fig1.png)

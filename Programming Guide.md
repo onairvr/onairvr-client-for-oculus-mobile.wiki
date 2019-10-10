@@ -13,6 +13,7 @@ When you connect and play onAirVR using [AirVRClient.Connect()](/onairvr/onairvr
 onAirVR Client automatically detects connected input devices of Oculus Mobile and sends their state to onAirVR Server. It also creates its own visual presentation for a tracked controller. That means you don't need to take care of input devices except for your own UI implementation of your client app. 
 
 Belows are input devices onAirVR Client for Oculus Mobile currently supports :
+* Oculus Touch
 * GearVR Touchpad
 * XBox compatible controller
 * GearVR Controller
